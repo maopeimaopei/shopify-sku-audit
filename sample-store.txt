@@ -1,0 +1,5 @@
+HAT-1
+MUG-1
+12
+Bag
+BAG
